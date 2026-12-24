@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no" />
+  <title>3DGS WebXR</title>
+  <script type="module" crossorigin src="./assets/index-mfOE9vat.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-WV5cHjol.js">
+  <link rel="modulepreload" crossorigin href="./assets/spark-CvD3WiUV.js">
+  <link rel="stylesheet" crossorigin href="./assets/index-CIlWCGUP.css">
+</head>
+<body>
+  <canvas id="xr-canvas"></canvas>
+
+  <div id="loading" class="loading">
+    <div class="loading-box">
+      <div id="loading-text">loading...</div>
+      <div class="loading-bar"><div id="loading-fill"></div></div>
+    </div>
+  </div>
+
+  <div id="hud" class="hud">
+    <div class="hud-meta">
+      <span id="xr-badge" class="meta-text"></span>
+      <div class="hud-actions">
+        <button id="btn-reset" class="text-btn" type="button">reset</button>
+        <button id="btn-toggle-hud" class="text-btn" type="button" title="H">hide</button>
+      </div>
+    </div>
+
+    <div class="hud-controls">
+      <select id="sel-exhibit" aria-label="Exhibit"></select>
+      <select id="sel-preset" aria-label="Preset">
+        <option value="performance">Performance</option>
+        <option value="ultra">Ultra FPS</option>
+        <option value="balanced">Balanced</option>
+      </select>
+    </div>
+
+    <div id="stats" class="stats">
+      <span><span id="stat-fps">--</span> fps</span>
+      <span><span id="stat-ms">--</span> ms</span>
+      <span id="stat-splats">--</span>
+      <span id="stat-xr" class="meta-dim"></span>
+    </div>
+  </div>
+
+  <button id="xr-enter-btn" class="xr-enter-btn hidden" type="button">
+    Enter VR
+  </button>
+
+</body>
+</html>
