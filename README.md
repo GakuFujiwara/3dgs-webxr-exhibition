@@ -92,10 +92,16 @@ https://<host>/?exhibition=1&preset=performance&hz=72
 
 ---
 
-## 本番ビルド & 展示用静的配信
+## 本番ビルド & GitHub Pages デプロイ
 
 ```bash
+# 本番ビルドのみ
 npm run build
+
+# ビルドして gh-pages ブランチへ再デプロイ
+npm run deploy
 ```
 
-`webxr/dist/` に最適化済みの静的ファイルが出力されます。そのまま Cloudflare Pages / Vercel / ローカル HTTPS サーバー等で展示配信できます。
+- 公開 URL: https://gakufujiwara.github.io/3dgs-webxr-exhibition/
+- 展示モード URL: https://gakufujiwara.github.io/3dgs-webxr-exhibition/?exhibition=1&preset=performance
+
